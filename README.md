@@ -1,6 +1,12 @@
-# Clanker
+<p align="center">
+  <img src="frontend/public/mascot.png" alt="Clanker mascot" width="180" />
+</p>
 
-A native desktop application built with [Wails v3](https://v3.wails.io/), Go and React + TypeScript (Vite).
+<h1 align="center">Clanker</h1>
+
+<p align="center">
+  A native desktop application built with <a href="https://v3.wails.io/">Wails v3</a>, Go and React + TypeScript (Vite).
+</p>
 
 ## Stack
 
