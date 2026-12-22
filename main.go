@@ -15,6 +15,9 @@ import (
 //go:embed all:frontend/dist
 var assets embed.FS
 
+//go:embed build/appicon.png
+var appIcon []byte
+
 const (
 	appName        = "Clanker"
 	appDescription = "Clanker desktop application"
@@ -59,6 +62,7 @@ func main() {
 	app = application.New(application.Options{
 		Name:        appName,
 		Description: appDescription,
+		Icon:        appIcon,
 		Logger:      logger,
 		LogLevel:    slog.LevelInfo,
 		Services: []application.Service{

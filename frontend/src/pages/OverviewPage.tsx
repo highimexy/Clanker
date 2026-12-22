@@ -59,6 +59,9 @@ export default function OverviewPage({ appInfo, theme, onNavigate }: OverviewPag
             </button>
           </div>
         </div>
+        <div className="hero-card__art" aria-hidden="true">
+          <img src="/mascot.png" alt="" />
+        </div>
       </div>
 
       <div className="card-grid">

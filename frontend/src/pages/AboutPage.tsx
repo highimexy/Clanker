@@ -19,7 +19,7 @@ export default function AboutPage({ appInfo, onOpenConfigDir }: AboutPageProps) 
       </header>
 
       <section className="about-card">
-        <img className="about-card__logo" src="/favicon.svg" alt="" />
+        <img className="about-card__logo" src="/mascot.png" alt="Clanker mascot" />
         <div className="about-card__text">
           <h2>
             {appInfo.name} <span className="badge">v{appInfo.version}</span>

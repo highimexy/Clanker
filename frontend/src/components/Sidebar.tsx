@@ -18,7 +18,7 @@ export default function Sidebar({ page, appInfo, onNavigate }: SidebarProps) {
   return (
     <aside className="sidebar">
       <div className="brand">
-        <img className="brand__logo" src="/favicon.svg" alt="" />
+        <img className="brand__logo" src="/mascot.png" alt="" />
         <div className="brand__text">
           <span className="brand__name">{appInfo?.name ?? 'Clanker'}</span>
           <span className="brand__meta">Desktop app</span>

@@ -20,6 +20,7 @@ The project already includes the basics a desktop app needs:
 - **File logging** — logs go to stderr and `logs/clanker.log` in the config directory, rotating once at 5 MiB on startup.
 - **Typed Go ↔ frontend bindings** — generated TypeScript interfaces and service modules in `frontend/bindings/`.
 - **Structured React UI** — sidebar navigation, Overview / Settings / About pages, adaptive light/dark theme, status bar and error handling.
+- **Branding** — custom mascot in the UI and generated icons for Windows, macOS and Linux from `build/appicon.png`.
 
 ## Development
 
@@ -66,7 +67,7 @@ cd frontend && npm run build   # TypeScript check + production frontend build
 │   │   ├── types.ts             # Shared frontend types and guards
 │   │   └── styles.css           # Theme variables and UI styles
 │   ├── bindings/                # Generated bindings (do not edit manually)
-│   └── public/favicon.svg
+│   └── public/                  # favicon.png and mascot.png
 ├── build/             # Platform build assets and Taskfiles (Linux, macOS, Windows, iOS, Android)
 ├── Taskfile.yml       # Root build/dev tasks
 └── build/config.yml   # Product metadata
